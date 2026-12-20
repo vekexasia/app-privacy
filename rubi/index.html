@@ -19,7 +19,7 @@
 <p>Ultimo aggiornamento: 20 dicembre 2026. App: Rubi, diario del ciclo (<code>com.popularapps.rubi</code>), sviluppata da Quantix SRL. Contatto: <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
 
 <h2>In breve</h2>
-<p>Rubi non ha account, server, pubblicità né strumenti di analisi, e noi non riceviamo alcun dato. L app non ha il permesso di accedere a Internet. Quello che registri resta sul telefono, cifrato, ed esce solo quando lo decidi tu.</p>
+<p>Rubi non ha account, pubblicità né strumenti di analisi, e noi non possiamo leggere alcun dato del diario. L app usa Internet solo per il link partner facoltativo, con dati cifrati end-to-end. Quello che registri resta sul telefono, cifrato, ed esce solo quando lo decidi tu.</p>
 
 <h2>Dati che registri</h2>
 <p>Date delle mestruazioni e intensità del flusso, sintomi, umore, attività sessuale, test di ovulazione, muco cervicale, temperatura basale, note, schema della pillola e impostazioni. Sono dati sulla salute e sulla vita sessuale: per questo restano solo sul tuo telefono.</p>
@@ -35,6 +35,7 @@
 <li><strong>Backup cifrato manuale</strong>: un file protetto dalla password che scegli, salvato dove indichi tu (per esempio una cartella o un servizio cloud). Senza la password nessuno può leggerlo, nemmeno noi.</li>
 <li><strong>Esportazione CSV o JSON</strong>: file non cifrato, creato solo quando lo chiedi, nella destinazione che scegli.</li>
 <li><strong>Backup di Android</strong>: Rubi entra nel backup di Google solo se è cifrato end-to-end con il blocco schermo del telefono, oppure durante il trasferimento diretto a un nuovo telefono. Negli altri casi i dati non vengono inclusi. Puoi gestire il backup nelle impostazioni di Android.</li>
+<li><strong>Link partner (facoltativo, spento finché non lo crei)</strong>: Rubi invia al nostro servizio su Cloudflare (<code>rubi.quantixsrl.com</code>) solo la stima della prossima mestruazione o la data di inizio di quella in corso, la finestra fertile solo se la scegli, il nome che inserisci e le date di aggiornamento e scadenza. Questi dati sono cifrati sul telefono (AES-256-GCM) con una chiave che sta solo nel link che condividi e non arriva mai al server: né noi né Cloudflare possiamo leggerli. Il server conserva il blob cifrato, un identificativo casuale e l impronta (hash) del token di scrittura, e lo cancella alla scadenza (30, 90 o 365 giorni) o subito quando revochi il link. Come ogni servizio di rete, Cloudflare vede l indirizzo IP e l orario delle richieste per consegnarle e per limitarne la frequenza; non teniamo log applicativi. Fornitore: Cloudflare, Inc. (<a href="https://www.cloudflare.com/privacypolicy/">informativa Cloudflare</a>). Chi ha il link può leggere questi dati: condividilo solo con chi vuoi.</li>
 <li><strong>Importazione da Flo o Clue</strong>: il file che scegli viene letto sul telefono e non viene inviato a nessuno.</li>
 </ul>
 
@@ -42,13 +43,13 @@
 <p>Le fonti mediche si aprono nel browser e la richiesta di valutazione apre la scheda su Google Play. Da quel momento valgono le informative di quei siti e di Google (<a href="https://policies.google.com/privacy">informativa Google</a>). Rubi non invia loro dati del diario.</p>
 
 <h2>Condivisione, conservazione, cancellazione</h2>
-<p>Non vendiamo né condividiamo dati, perché non ne riceviamo. I dati restano finché non li cancelli: Impostazioni &gt; Elimina tutti i dati (tieni premuto per confermare), oppure disinstalla l app. I file di backup o di esportazione che hai creato restano dove li hai salvati e li gestisci tu. Le copie nel backup di Android si gestiscono dalle impostazioni di Android e del tuo account Google.</p>
+<p>Non vendiamo né condividiamo dati. Gli unici dati che passano dal nostro servizio sono quelli del link partner, cifrati e illeggibili per noi. I dati restano finché non li cancelli: Impostazioni &gt; Elimina tutti i dati (tieni premuto per confermare), oppure disinstalla l app. I file di backup o di esportazione che hai creato restano dove li hai salvati e li gestisci tu. Le copie nel backup di Android si gestiscono dalle impostazioni di Android e del tuo account Google.</p>
 
 <h2>I tuoi diritti</h2>
-<p>Titolare del trattamento: Quantix SRL. L unico dato che può arrivarci è quello che ci mandi tu scrivendoci (per esempio indirizzo email e testo del messaggio): lo usiamo solo per risponderti e lo cancelliamo quando non serve più. Non trattiamo i tuoi dati sui nostri sistemi, quindi non abbiamo nulla da consultare, correggere o cancellare per tuo conto: hai il pieno controllo dall app. Per domande scrivi a <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
+<p>Titolare del trattamento: Quantix SRL. L unico dato che può arrivarci è quello che ci mandi tu scrivendoci (per esempio indirizzo email e testo del messaggio): lo usiamo solo per risponderti e lo cancelliamo quando non serve più. Del link partner conserviamo solo dati cifrati che non possiamo leggere né associare a te; li cancelli revocando il link dall app. Per il resto non trattiamo i tuoi dati sui nostri sistemi: hai il pieno controllo dall app. Per domande scrivi a <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
 
 <h2>Età</h2>
-<p>Rubi è pensata per persone dai 13 anni in su. Non raccoglie dati di nessun utente, minori compresi.</p>
+<p>Rubi è pensata per persone dai 13 anni in su. Non raccoglie dati leggibili di nessun utente, minori compresi.</p>
 
 <h2>Avviso medico</h2>
 <p>Rubi non è un dispositivo medico e non diagnostica, cura, tratta né previene alcuna condizione medica. Per dubbi sulla tua salute consulta un professionista sanitario.</p>
@@ -62,7 +63,7 @@
 <p>Last updated: 20 December 2026. App: Rubi, period diary (<code>com.popularapps.rubi</code>), developed by Quantix SRL. Contact: <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
 
 <h2>In short</h2>
-<p>Rubi has no account, no servers, no ads and no analytics, and we receive no data at all. The app does not have permission to access the internet. What you log stays on your phone, encrypted, and leaves it only when you decide.</p>
+<p>Rubi has no account, no ads and no analytics, and we cannot read any diary data. The app uses the internet only for the optional partner link, with end-to-end encrypted data. What you log stays on your phone, encrypted, and leaves it only when you decide.</p>
 
 <h2>Data you log</h2>
 <p>Period dates and flow, symptoms, mood, sexual activity, ovulation tests, cervical mucus, basal body temperature, notes, pill schedule and settings. These are data about health and sex life: that is why they stay only on your phone.</p>
@@ -78,6 +79,7 @@
 <li><strong>Manual encrypted backup</strong>: a file protected by a password you choose, saved where you decide (for example a folder or a cloud service). Without the password nobody can read it, not even us.</li>
 <li><strong>CSV or JSON export</strong>: an unencrypted file, created only when you ask, in the place you choose.</li>
 <li><strong>Android backup</strong>: Rubi is included in Google's backup only when it is end-to-end encrypted with your phone's screen lock, or during a direct transfer to a new phone. Otherwise the data is left out. You can manage backup in Android settings.</li>
+<li><strong>Partner link (optional, off until you create it)</strong>: Rubi sends our service on Cloudflare (<code>rubi.quantixsrl.com</code>) only the estimate of your next period or the start date of the current one, the fertile window only if you choose it, the name you enter, and the update and expiry dates. These data are encrypted on the phone (AES-256-GCM) with a key that lives only in the link you share and never reaches the server: neither we nor Cloudflare can read them. The server keeps the encrypted blob, a random identifier and a hash of the write token, and deletes them at expiry (30, 90 or 365 days) or as soon as you revoke the link. Like any network service, Cloudflare sees the IP address and time of requests to deliver them and to limit their rate; we keep no application logs. Provider: Cloudflare, Inc. (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>). Anyone with the link can read these data: share it only with people you choose.</li>
 <li><strong>Import from Flo or Clue</strong>: the file you pick is read on the phone and not sent to anyone.</li>
 </ul>
 
@@ -85,13 +87,13 @@
 <p>Medical sources open in your browser, and the rating request opens the Google Play listing. From then on, the policies of those sites and of Google apply (<a href="https://policies.google.com/privacy">Google privacy policy</a>). Rubi sends them no diary data.</p>
 
 <h2>Sharing, retention, deletion</h2>
-<p>We do not sell or share data, because we receive none. Your data stays until you delete it: Settings &gt; Delete all data (hold to confirm), or uninstall the app. Backup or export files you created stay where you saved them, under your control. Copies in Android backup are managed from Android and Google Account settings.</p>
+<p>We do not sell or share data. The only data passing through our service are those of the partner link, encrypted and unreadable to us. Your data stays until you delete it: Settings &gt; Delete all data (hold to confirm), or uninstall the app. Backup or export files you created stay where you saved them, under your control. Copies in Android backup are managed from Android and Google Account settings.</p>
 
 <h2>Your rights</h2>
-<p>Data controller: Quantix SRL. The only data that can reach us is what you send when you write to us (for example your email address and message): we use it only to reply and delete it when no longer needed. We do not process your data on our systems, so there is nothing we can access, correct or delete on your behalf: you have full control in the app. For questions write to <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
+<p>Data controller: Quantix SRL. The only data that can reach us is what you send when you write to us (for example your email address and message): we use it only to reply and delete it when no longer needed. For the partner link we keep only encrypted data that we cannot read or link to you; you delete them by revoking the link in the app. Otherwise we do not process your data on our systems: you have full control in the app. For questions write to <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
 
 <h2>Age</h2>
-<p>Rubi is designed for people aged 13 and over. It collects no data from any user, including minors.</p>
+<p>Rubi is designed for people aged 13 and over. It collects no readable data from any user, including minors.</p>
 
 <h2>Medical notice</h2>
 <p>Rubi is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. For questions about your health, consult a healthcare professional.</p>
