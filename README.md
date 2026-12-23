@@ -6,3 +6,4 @@ One folder per app, each with a self-contained `index.html` (no external resourc
 
 - `scanner/`: Scanner (`com.documentscanner.quantix`), source in the app repository at `docs/privacy/index.html`.
 - `rubi/`: Rubi (`com.popularapps.rubi`), source in the app repository at `docs/privacy/index.html`.
+- `ecorda/`: Ecorda (`com.popularapps.ecorda`), source in the app repository at `docs/privacy/index.html`.
