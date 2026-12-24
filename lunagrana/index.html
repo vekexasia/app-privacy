@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunagrana: informativa privacy / privacy policy</title>
+<style>
+  body { font: 16px/1.55 system-ui, sans-serif; max-width: 44rem; margin: 2rem auto; padding: 0 1rem; color: #231918; background: #fff8f6; }
+  h1 { font-size: 1.6rem; color: #8b1a1a; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  nav a { margin-right: 1rem; } a { color: #8b1a1a; }
+  @media (prefers-color-scheme: dark) { body { background: #1a1111; color: #f1dedc; } h1, a { color: #ffb4a9; } }
+</style>
+</head>
+<body>
+<nav><a href="#it">Italiano</a><a href="#en">English</a></nav>
+
+<section id="it" lang="it">
+<h1>Lunagrana: informativa privacy</h1>
+<p>Ultimo aggiornamento: 24 dicembre 2026. App: Lunagrana, diario del ciclo (<code>com.popularapps.rubi</code>), sviluppata da Quantix SRL. Contatto: <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
+
+<h2>In breve</h2>
+<p>Lunagrana non ha account, pubblicità né strumenti di analisi, e noi non possiamo leggere alcun dato del diario. L app usa Internet solo per il link partner facoltativo, con dati cifrati end-to-end. Quello che registri resta sul telefono, cifrato, ed esce solo quando lo decidi tu.</p>
+
+<h2>Dati che registri</h2>
+<p>Date delle mestruazioni e intensità del flusso, sintomi, umore, attività sessuale, test di ovulazione, test di gravidanza, muco cervicale, temperatura basale, peso, note, schema della pillola e impostazioni. Sono dati sulla salute e sulla vita sessuale: per questo restano solo sul tuo telefono.</p>
+<ul>
+<li><strong>Archiviazione</strong>: un file cifrato (AES-256-GCM) nella memoria privata dell app, con una chiave custodita dal Keystore di Android che non può essere esportata.</li>
+<li><strong>Previsioni e statistiche</strong>: calcolate sul telefono. Sono stime, non diagnosi, e Lunagrana non è un metodo contraccettivo.</li>
+<li><strong>Promemoria</strong>: notifiche locali programmate sul telefono. Puoi usare un testo neutro che non nomina il ciclo.</li>
+<li><strong>Widget</strong>: facoltativo. Di default mostra solo Lunagrana; il conto alla rovescia, il giorno del ciclo o le settimane di gravidanza compaiono solo se li scegli, e chi vede lo schermo del telefono può leggerli. Con il blocco app attivo il widget mostra solo Lunagrana. I dati del widget sono calcolati sul telefono e non vengono inviati a nessuno.</li>
+<li><strong>Blocco app</strong>: facoltativo, usa impronta, volto o blocco schermo del sistema. L app riceve solo l esito, mai i dati biometrici. Con il blocco attivo lo schermo dell app non compare in screenshot e nell elenco delle app recenti.</li>
+</ul>
+
+<h2>Quando i dati lasciano il telefono</h2>
+<ul>
+<li><strong>Backup cifrato manuale</strong>: un file protetto dalla password che scegli, salvato dove indichi tu (per esempio una cartella o un servizio cloud). Senza la password nessuno può leggerlo, nemmeno noi.</li>
+<li><strong>Esportazione CSV o JSON</strong>: file non cifrato, creato solo quando lo chiedi, nella destinazione che scegli.</li>
+<li><strong>Backup di Android</strong>: Lunagrana entra nel backup di Google solo se è cifrato end-to-end con il blocco schermo del telefono, oppure durante il trasferimento diretto a un nuovo telefono. Negli altri casi i dati non vengono inclusi. Puoi gestire il backup nelle impostazioni di Android.</li>
+<li><strong>Link partner (facoltativo, spento finché non lo crei)</strong>: Lunagrana invia al nostro servizio su Cloudflare (<code>lunagrana.quantixsrl.com</code>) solo la stima della prossima mestruazione o la data di inizio di quella in corso, la finestra fertile solo se la scegli, il nome che inserisci e le date di aggiornamento e scadenza. Questi dati sono cifrati sul telefono (AES-256-GCM) con una chiave che sta solo nel link che condividi e non arriva mai al server: né noi né Cloudflare possiamo leggerli. Il server conserva il blob cifrato, un identificativo casuale e l impronta (hash) del token di scrittura, e lo cancella alla scadenza (30, 90 o 365 giorni) o subito quando revochi il link. Come ogni servizio di rete, Cloudflare vede l indirizzo IP e l orario delle richieste per consegnarle e per limitarne la frequenza; non teniamo log applicativi. Fornitore: Cloudflare, Inc. (<a href="https://www.cloudflare.com/privacypolicy/">informativa Cloudflare</a>). Chi ha il link può leggere questi dati: condividilo solo con chi vuoi.</li>
+<li><strong>Importazione da Flo, Clue o Period Calendar</strong>: il file che scegli viene letto sul telefono e non viene inviato a nessuno.</li>
+<li><strong>Lunagrana Premium (facoltativo)</strong>: l acquisto avviene con il sistema di pagamento di Google Play, nelle sue schermate. Il pagamento lo gestisce Google secondo le sue condizioni: noi non riceviamo il tuo nome, la tua email né i dati di pagamento. Lunagrana chiede a Google Play sul telefono solo quali acquisti risultano attivi (prodotto, stato, data e identificativo dell acquisto) e ne verifica la firma sul telefono, senza un nostro server. Nessun dato del diario passa a Google per l acquisto. Abbonamenti e rimborsi si gestiscono da Google Play (<a href="https://policies.google.com/privacy">informativa Google</a>).</li>
+</ul>
+
+<h2>Link esterni</h2>
+<p>Le fonti mediche si aprono nel browser e la richiesta di valutazione apre la scheda su Google Play. Da quel momento valgono le informative di quei siti e di Google (<a href="https://policies.google.com/privacy">informativa Google</a>). Lunagrana non invia loro dati del diario.</p>
+
+<h2>Condivisione, conservazione, cancellazione</h2>
+<p>Non vendiamo né condividiamo dati. Gli unici dati che passano dal nostro servizio sono quelli del link partner, cifrati e illeggibili per noi. I dati restano finché non li cancelli: Impostazioni &gt; Elimina tutti i dati (tieni premuto per confermare), oppure disinstalla l app. I file di backup o di esportazione che hai creato restano dove li hai salvati e li gestisci tu. Le copie nel backup di Android si gestiscono dalle impostazioni di Android e del tuo account Google.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Titolare del trattamento: Quantix SRL, Via G. Pergolesi 2, Milano, P.IVA 04409710276. L unico dato che può arrivarci è quello che ci mandi tu scrivendoci (per esempio indirizzo email e testo del messaggio): lo usiamo solo per risponderti e lo cancelliamo quando non serve più. Del link partner conserviamo solo dati cifrati che non possiamo leggere né associare a te; li cancelli revocando il link dall app. Per il resto non trattiamo i tuoi dati sui nostri sistemi: hai il pieno controllo dall app. Per domande scrivi a <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
+
+<h2>Età</h2>
+<p>Lunagrana è pensata per persone dai 13 anni in su. Non raccoglie dati leggibili di nessun utente, minori compresi.</p>
+
+<h2>Avviso medico</h2>
+<p>Lunagrana non è un dispositivo medico e non diagnostica, cura, tratta né previene alcuna condizione medica. Per dubbi sulla tua salute consulta un professionista sanitario.</p>
+
+<h2>Modifiche</h2>
+<p>Se questa informativa cambia, aggiorniamo questa pagina e la data in alto.</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Lunagrana: privacy policy</h1>
+<p>Last updated: 24 December 2026. App: Lunagrana, period diary (<code>com.popularapps.rubi</code>), developed by Quantix SRL. Contact: <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
+
+<h2>In short</h2>
+<p>Lunagrana has no account, no ads and no analytics, and we cannot read any diary data. The app uses the internet only for the optional partner link, with end-to-end encrypted data. What you log stays on your phone, encrypted, and leaves it only when you decide.</p>
+
+<h2>Data you log</h2>
+<p>Period dates and flow, symptoms, mood, sexual activity, ovulation tests, pregnancy tests, cervical mucus, basal body temperature, weight, notes, pill schedule and settings. These are data about health and sex life: that is why they stay only on your phone.</p>
+<ul>
+<li><strong>Storage</strong>: one encrypted file (AES-256-GCM) in the app's private storage, with a key held by the Android Keystore that cannot be exported.</li>
+<li><strong>Predictions and statistics</strong>: computed on the phone. They are estimates, not diagnoses, and Lunagrana is not a method of birth control.</li>
+<li><strong>Reminders</strong>: local notifications scheduled on the phone. You can use a neutral text that does not mention your cycle.</li>
+<li><strong>Widget</strong>: optional. By default it shows only Lunagrana; the countdown, cycle day or pregnancy weeks appear only if you choose them, and anyone who sees your phone screen can read them. When app lock is on, the widget shows only Lunagrana. Widget data is computed on the phone and sent to no one.</li>
+<li><strong>App lock</strong>: optional, uses the system fingerprint, face or screen lock. The app only receives the result, never biometric data. While the lock is on, the app's screen does not appear in screenshots or in the recent apps list.</li>
+</ul>
+
+<h2>When data leaves the phone</h2>
+<ul>
+<li><strong>Manual encrypted backup</strong>: a file protected by a password you choose, saved where you decide (for example a folder or a cloud service). Without the password nobody can read it, not even us.</li>
+<li><strong>CSV or JSON export</strong>: an unencrypted file, created only when you ask, in the place you choose.</li>
+<li><strong>Android backup</strong>: Lunagrana is included in Google's backup only when it is end-to-end encrypted with your phone's screen lock, or during a direct transfer to a new phone. Otherwise the data is left out. You can manage backup in Android settings.</li>
+<li><strong>Partner link (optional, off until you create it)</strong>: Lunagrana sends our service on Cloudflare (<code>lunagrana.quantixsrl.com</code>) only the estimate of your next period or the start date of the current one, the fertile window only if you choose it, the name you enter, and the update and expiry dates. These data are encrypted on the phone (AES-256-GCM) with a key that lives only in the link you share and never reaches the server: neither we nor Cloudflare can read them. The server keeps the encrypted blob, a random identifier and a hash of the write token, and deletes them at expiry (30, 90 or 365 days) or as soon as you revoke the link. Like any network service, Cloudflare sees the IP address and time of requests to deliver them and to limit their rate; we keep no application logs. Provider: Cloudflare, Inc. (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>). Anyone with the link can read these data: share it only with people you choose.</li>
+<li><strong>Import from Flo, Clue or Period Calendar</strong>: the file you pick is read on the phone and not sent to anyone.</li>
+<li><strong>Lunagrana Premium (optional)</strong>: you buy through Google Play's payment system, in its own screens. Google handles the payment under its terms: we do not receive your name, email or payment details. On the phone, Lunagrana asks Google Play only which purchases are active (product, state, date and purchase identifier) and checks their signature on the phone, with no server of ours. No diary data goes to Google for the purchase. Subscriptions and refunds are managed in Google Play (<a href="https://policies.google.com/privacy">Google privacy policy</a>).</li>
+</ul>
+
+<h2>External links</h2>
+<p>Medical sources open in your browser, and the rating request opens the Google Play listing. From then on, the policies of those sites and of Google apply (<a href="https://policies.google.com/privacy">Google privacy policy</a>). Lunagrana sends them no diary data.</p>
+
+<h2>Sharing, retention, deletion</h2>
+<p>We do not sell or share data. The only data passing through our service are those of the partner link, encrypted and unreadable to us. Your data stays until you delete it: Settings &gt; Delete all data (hold to confirm), or uninstall the app. Backup or export files you created stay where you saved them, under your control. Copies in Android backup are managed from Android and Google Account settings.</p>
+
+<h2>Your rights</h2>
+<p>Data controller: Quantix SRL, Via G. Pergolesi 2, Milano, P.IVA 04409710276. The only data that can reach us is what you send when you write to us (for example your email address and message): we use it only to reply and delete it when no longer needed. For the partner link we keep only encrypted data that we cannot read or link to you; you delete them by revoking the link in the app. Otherwise we do not process your data on our systems: you have full control in the app. For questions write to <a href="mailto:apps@quantixsrl.com">apps@quantixsrl.com</a>.</p>
+
+<h2>Age</h2>
+<p>Lunagrana is designed for people aged 13 and over. It collects no readable data from any user, including minors.</p>
+
+<h2>Medical notice</h2>
+<p>Lunagrana is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. For questions about your health, consult a healthcare professional.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we update this page and the date at the top.</p>
+</section>
+</body>
+</html>
